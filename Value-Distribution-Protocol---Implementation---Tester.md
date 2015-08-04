@@ -25,13 +25,12 @@ the value distribution tester just simulates the db writing process (to make sur
 in order to test protocol function implementation, it is sufficient to use the protocol function tester. 
 
 inside  ‘tester' directory we have 2 testers one for each object:
-===============================================================================================================
+
 (a) ‘protocol_function_test.py’ :
 prerequisites: none.
 tests function calculations,
 we can modify the ‘bids’ and ‘total_sys_rep'  where the current bid being the last bid in the bids array,
 and run   ‘protocol_function_test.py’. (you can view the tester debug output also in the file: ‘protocol_function.log' ) 
-===============================================================================================================
 
 (b) ‘protocol_test.py’ :
 prerequisites: install python ‘sqlalchemy’ module, by executing the following:  'pip install sqlalchemy’.
@@ -56,4 +55,3 @@ data loading has a few assumptions:
 ‘contributors[i].contributer_id', and 'bids[i].owner’ are user ids, but notice that
 user id is established according to the order appeared in users.json
 2) there is only one contribution created in the load process. (its id is 1)
-===============================================================================================================
