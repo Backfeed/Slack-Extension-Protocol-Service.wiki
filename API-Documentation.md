@@ -71,3 +71,41 @@ Name | Type | Example | Description
 
 ***
 
+### Evaluate Contribution
+* url: /bids
+* Type: POST
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+contributionId | Integer | 3 |
+evaluation | Integer | 25
+***
+
+### Create Milestone
+* url: /milestone
+* Type: POST
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+Title | string | "50% of forestation done"
+Description | String | "We covered the entire south side, only the north is left. Oxygen for everyone!" |
+evaluatingProject (Should be evaluatingOrganization) | String (Should be Integer) | "4"
+***
+
+### Get Milestone
+* url: /milestone/:milestoneId
+* Type: GET
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+Title | string | "50% of forestation done"
+Description | String | "We covered the entire south side, only the north is left. Oxygen for everyone!" |
+evaluatingProject (Should be evaluatingOrganization) | String (Should be Integer) | "4"
+***
+
