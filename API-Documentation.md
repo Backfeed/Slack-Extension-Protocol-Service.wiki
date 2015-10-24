@@ -2,11 +2,72 @@ Base url:
 api.backfeed.cc
 
 All calls require to pass satellizer_token in the header (add link to how to obtain this token)
+Through the satellizer token the server identifies the user and the relevant organization
 
-Create a new organisation
-url: /
-params:
+***
 
-| Type | Dscription
---- | --- | ---
-code | String | three letters representing the tokens (like BTC for BitCoin)
+### Create a new organisation
+* url: /organization
+* Type: POST
+* Response: 
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+code | String | "BTC" | Three letters representing the tokens (like BTC for BitCoin)
+contributors | Array of objects | [{ id: "U06PXNST0", percentage: 100 }] | The contributors to the founding of the project
+initialTokens | Integer | 1000000 | The amount of tokens to be distributed between the founders. This is just a reference for future evaluations and has no meaning on it's own
+passingResponsibilityRate | String (Should be number) | "40" | link for more information here
+similarEvaluationRate | Number | 32 | link for more info here
+token_name | String | "Awesomeness coins" | Name of the tokens
+
+***
+
+### Get all organizations
+* url: /organization/all
+* Type: GET
+* Response: [{}]
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+
+***
+
+### Get organization
+* url: /organization/:organizationId
+* Type: GET
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+
+***
+
+### Create Contribution
+* url: /contribution
+* Type: POST
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+Title | String | "Fix the hallway door" |
+Description | String | "The hallway door handle falls down every once in a while. I've tightened the screws and oiled the hinges
+contributors | Array of Objects | [{ id: "U06PXNST0", percentage: 100 }]
+orgId? | Integer | 12 |
+
+***
+
+### Get Contribution
+* url: /contribution/:contributionId
+* Type: GET
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+
+***
+
