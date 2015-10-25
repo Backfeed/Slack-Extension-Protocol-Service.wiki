@@ -103,6 +103,7 @@ evaluatingProject (Should be evaluatingOrgId) | String (Should be Integer) | "4"
   id: 9, date: '', description: '', title: '', startDate: '', endDate: '', creatorId: 1, evaluatingOrgId: 3, orgId: 2, totalValue: 50, 
   contributions: [{ id: 1, contributors: [{ imgUrl: '', id: 9 }], date: '', description: '', title: '', valuation: 20  
   }],
+  contributors: [{ id: 1, imgUrl: '', name: '', percentage: 20, fullName: '' }]
 }
 * params:
 
@@ -114,10 +115,63 @@ Name | Type | Example | Description
 ### Get Current Milestone / On Going Work
 * url: /organization/currentStatus/:orgId
 * Type: GET
-* Response: {}
+* Response: same as get milestone
 * params:
 
 Name | Type | Example | Description
 --- | --- | --- | ---
 
 ***
+
+### Evaluate Milestone
+* url: /milestoneBids
+* Type: POST
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+milestoneId | Integer | 4
+evaluation: Integer: 6
+***
+
+### Create User
+* url: /
+* Type: POST
+* Response: {}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+name | String | adam
+fullName | String | Adam Goldman
+imgUrl | String | http://abra.kadabra.com/alakazamMyAwesomePic.jpg
+***
+
+### Create Users
+* url: /
+* Type: POST
+* Response: {}
+* params: Array of create user params (see above)
+
+***
+
+### delete User
+* url: /
+* Type: DELETE
+* Response: {}
+* params: 
+Name | Type | Example | Description
+--- | --- | --- | ---
+userId | Integer | 4
+
+***
+
+### delete Users
+* url: /
+* Type: DELETE
+* Response: {}
+* params: Array of delete user params (see above)
+
+***
+
