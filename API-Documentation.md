@@ -93,19 +93,31 @@ Name | Type | Example | Description
 --- | --- | --- | ---
 Title | string | "50% of forestation done"
 Description | String | "We covered the entire south side, only the north is left. Oxygen for everyone!" |
-evaluatingProject (Should be evaluatingOrganization) | String (Should be Integer) | "4"
+evaluatingProject (Should be evaluatingOrgId) | String (Should be Integer) | "4"
 ***
 
 ### Get Milestone
 * url: /milestone/:milestoneId
+* Type: GET
+* Response: { 
+  id: 9, date: '', description: '', title: '', startDate: '', endDate: '', creatorId: 1, evaluatingOrgId: 3, orgId: 2, totalValue: 50, 
+  contributions: [{ id: 1, contributors: [{ imgUrl: '', id: 9 }], date: '', description: '', title: '', valuation: 20  
+  }],
+}
+* params:
+
+Name | Type | Example | Description
+--- | --- | --- | ---
+
+***
+
+### Get Current Milestone / On Going Work
+* url: /organization/currentStatus/:orgId
 * Type: GET
 * Response: {}
 * params:
 
 Name | Type | Example | Description
 --- | --- | --- | ---
-Title | string | "50% of forestation done"
-Description | String | "We covered the entire south side, only the north is left. Oxygen for everyone!" |
-evaluatingProject (Should be evaluatingOrganization) | String (Should be Integer) | "4"
-***
 
+***
