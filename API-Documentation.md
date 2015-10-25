@@ -161,6 +161,7 @@ imgUrl | String | http://abra.kadabra.com/alakazamMyAwesomePic.jpg
 * Type: DELETE
 * Response: {}
 * params: 
+
 Name | Type | Example | Description
 --- | --- | --- | ---
 userId | Integer | 4
