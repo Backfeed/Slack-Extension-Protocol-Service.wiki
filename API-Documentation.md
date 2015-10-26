@@ -156,7 +156,7 @@ imgUrl | String | http://abra.kadabra.com/alakazamMyAwesomePic.jpg
 
 ***
 
-### delete User
+### Delete User
 * url: /
 * Type: DELETE
 * Response: {}
@@ -168,11 +168,19 @@ userId | Integer | 4
 
 ***
 
-### delete Users
+### Delete Users
 * url: /
 * Type: DELETE
 * Response: {}
 * params: Array of delete user params (see above)
+
+***
+
+### Get Current User
+* url: /api/me
+* Type: GET
+* Response: {}
+* params:
 
 ***
 
