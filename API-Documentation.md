@@ -207,6 +207,7 @@ projects | Array of Objects | [{ id: 4, name: "Windmill" }]
 * url: /member/status/:userId/:projectId
 * Type: GET
 * Response:
+
 Name | Type | Example | Description
 --- | --- | --- | ---
 tokenCode | String | "ATC"
@@ -215,6 +216,7 @@ contributions | Array of Objects | Same as previous
 reputation | Integer | 1003260.0
 reputationPercentage | Integer | 32
 tokens | Integer | 34
+
 * params:
 
 ***
