@@ -27,12 +27,14 @@ similarEvaluationRate | Number | 32 | link for more info here
 * url: /organization/all
 * Type: GET
 * Response: Array of Objects with each containing:
+
 Name | Type | Example | Description
 --- | --- | --- | ---
 id | Integer | 5
 name | String | "the greatest project of all times"
 tokenName | String | "Greatness Coin"
 tokenCode | String | "GRC"
+
 ***
 
 ### Get organization
@@ -82,6 +84,7 @@ Name | Type | Example | Description
 --- | --- | --- | ---
 contributionId | Integer | 3 |
 evaluation | Integer | 25
+
 ***
 
 ### Create Milestone
@@ -95,6 +98,7 @@ Name | Type | Example | Description
 Title | string | "50% of forestation done"
 Description | String | "We covered the entire south side, only the north is left. Oxygen for everyone!" |
 evaluatingProject (Should be evaluatingOrgId) | String (Should be Integer) | "4"
+
 ***
 
 ### Get Milestone
@@ -106,6 +110,7 @@ evaluatingProject (Should be evaluatingOrgId) | String (Should be Integer) | "4"
   }],
   contributors: [{ id: 1, imgUrl: '', name: '', percentage: 20, fullName: '' }]
 }
+
 * params:
 
 Name | Type | Example | Description
@@ -134,6 +139,7 @@ Name | Type | Example | Description
 --- | --- | --- | ---
 milestoneId | Integer | 4
 evaluation: Integer: 6
+
 ***
 
 ### Create User
@@ -147,6 +153,7 @@ Name | Type | Example | Description
 name | String | adam
 fullName | String | Adam Goldman
 imgUrl | String | http://abra.kadabra.com/alakazamMyAwesomePic.jpg
+
 ***
 
 ### Create Users
@@ -181,12 +188,14 @@ userId | Integer | 4
 * url: /api/me
 * Type: GET
 * Response:
+
 Name | Type | Example | Description
 --- | --- | --- | ---
 name | String | "adam"
 fullName | String | "Adam Goldman"
 imgUrl | String | "https://secure.gravatar.com/avatar/eb26f94528ca07970f54a7e1b65163b6.jpg?s=48&d=https%3A%2F%2Fslack.global.ssl.fastly.net%2F66f9%2Fimg%2Favatars%2Fava_0018-48.png"
 id | Integer | 2
+
 * params:
 
 ***
@@ -195,10 +204,12 @@ id | Integer | 2
 * url: /member/status/:userId
 * Type: GET
 * Response:
+
 Name | Type | Example | Description
 --- | --- | --- | ---
 contributions | Array of Objects | [{ date: "2015-10-26", currentValuation: 5, id: 70, myWeight: 0, reputationDelta: 4, title: "test1", userId: 2}]
 projects | Array of Objects | [{ id: 4, name: "Windmill" }]
+
 * params:
 
 ***
