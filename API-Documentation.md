@@ -14,24 +14,25 @@ Through the satellizer token the server identifies the user and the relevant org
 
 Name | Type | Example | Description
 --- | --- | --- | ---
-code | String | "BTC" | Three letters representing the tokens (like BTC for BitCoin)
-contributors | Array of objects | [{ id: "U06PXNST0", percentage: 100 }] | The contributors to the founding of the project
+tokenCode | String | "BTC" | Three letters representing the tokens (like BTC for BitCoin)
+tokenName | String | "Awesomeness coins" |
+founders | Array of objects | [{ id: "U06PXNST0", percentage: 100 }] | The contributors to the founding of the project
 initialTokens | Integer | 1000000 | The amount of tokens to be distributed between the founders. This is just a reference for future evaluations and has no meaning on it's own
-passingResponsibilityRate | String (Should be number) | "40" | link for more information here
+passingResponsibilityRate | Number | 40 | link for more information here
 similarEvaluationRate | Number | 32 | link for more info here
-token_name | String | "Awesomeness coins" | Name of the tokens
 
 ***
 
 ### Get all organizations
 * url: /organization/all
 * Type: GET
-* Response: [{}]
-* params:
-
+* Response: Array of Objects with each containing:
 Name | Type | Example | Description
 --- | --- | --- | ---
-
+id | Integer | 5
+name | String | "the greatest project of all times"
+tokenName | String | "Greatness Coin"
+tokenCode | String | "GRC"
 ***
 
 ### Get organization
@@ -208,7 +209,7 @@ projects | Array of Objects | [{ id: 4, name: "Windmill" }]
 * Response:
 Name | Type | Example | Description
 --- | --- | --- | ---
-code | String | "ATC"
+tokenCode | String | "ATC"
 tokenName | String | "Adam test coins"
 contributions | Array of Objects | Same as previous
 reputation | Integer | 1003260.0
