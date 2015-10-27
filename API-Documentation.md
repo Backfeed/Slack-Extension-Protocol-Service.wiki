@@ -179,8 +179,41 @@ userId | Integer | 4
 ### Get Current User
 * url: /api/me
 * Type: GET
-* Response: {}
+* Response:
+Name | Type | Example | Description
+--- | --- | --- | ---
+name | String | "adam"
+fullName | String | "Adam Goldman"
+imgUrl | String | "https://secure.gravatar.com/avatar/eb26f94528ca07970f54a7e1b65163b6.jpg?s=48&d=https%3A%2F%2Fslack.global.ssl.fastly.net%2F66f9%2Fimg%2Favatars%2Fava_0018-48.png"
+id | Integer | 2
 * params:
 
 ***
 
+### Get All User's Projects and Contributions
+* url: /member/status/:userId
+* Type: GET
+* Response:
+Name | Type | Example | Description
+--- | --- | --- | ---
+contributions | Array of Objects | [{ date: "2015-10-26", currentValuation: 5, id: 70, myWeight: 0, reputationDelta: 4, title: "test1", userId: 2}]
+projects | Array of Objects | [{ id: 4, name: "Windmill" }]
+* params:
+
+***
+
+### Get a User's Project 
+* url: /member/status/:userId/:projectId
+* Type: GET
+* Response:
+Name | Type | Example | Description
+--- | --- | --- | ---
+code | String | "ATC"
+tokenName | String | "Adam test coins"
+contributions | Array of Objects | Same as previous
+reputation | Integer | 1003260.0
+reputationPercentage | Integer | 32
+tokens | Integer | 34
+* params:
+
+***
